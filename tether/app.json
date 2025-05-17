@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Twinle",
+    "slug": "twinle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/landing.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2c2c2c"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.twinle.app",
+      "permissions": [
+        "android.permission.READ_CONTACTS"      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1fc7a2a2-a367-454b-a438-4ffbb3881fc3"
+      }
+    },
+    "plugins": [
+      "react-native-edge-to-edge",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-9861697775760206~9551810515"
+        }
+      ]
+    ]
+  }
+}
